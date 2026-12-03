@@ -1,12 +1,12 @@
 # Git Pull Requests and Code Reviews
 
-**Technical Interview Preparation | Tutorial 02**  
+**Technical Learning Notes | Tutorial 02**  
 **Level:** Beginner to Advanced  
 **Audience:** SQL Server, SSIS, ETL, Data Warehousing and BI professionals
 
 ## Learning outcomes
 
-After this tutorial, you can explain pull requests (PRs), create and review them in GitHub, respond to feedback, understand approvals and branch protection, and answer common interview questions.
+After this tutorial, you can explain pull requests (PRs), create and review them in GitHub, respond to feedback, understand approvals and branch protection, and apply these practices to collaborative development.
 
 ## 1. What is a pull request?
 
@@ -22,7 +22,7 @@ feature/optimize-customer-load:         D---E
                                          +--> Pull request into main
 ```
 
-**Interview answer:** A pull request is a collaboration and review mechanism used to propose and validate changes before merging them into a target branch.
+**Key takeaway:** A pull request is a collaboration and review mechanism used to propose and validate changes before merging them into a target branch.
 
 ## 2. Why do teams use pull requests?
 
@@ -171,7 +171,7 @@ git push
 4. The existing PR updates automatically with the new commit.
 5. Reply to the review comment with what changed; request re-review if needed.
 
-**Interview answer:** I address feedback on the PR branch, commit and push the fix, then communicate the resolution and wait for required checks and approvals.
+**Recommended practice:** Address feedback on the PR branch, commit and push the fix, then communicate the resolution and wait for required checks and approvals.
 
 ## 6. Draft PRs vs ready-for-review PRs
 
@@ -192,8 +192,7 @@ Repositories can enforce policies such as:
 
 These are **configurable**; do not assume every repository has the same requirements. GitHub may use branch protection rules or repository rulesets.
 
-**Interview question:** Why protect `main`?  
-**Answer:** To reduce the chance of unreviewed or untested changes entering the stable code line.
+**Why protect `main`?** To reduce the chance of unreviewed or untested changes entering the stable code line.
 
 ## 8. PR checks and CI/CD
 
@@ -260,7 +259,7 @@ git push
 
 Only run the `git add` and `git commit` conflict-resolution steps if a merge conflict actually occurred. A clean merge may complete automatically; then simply push.
 
-## 11. Interview questions and answers
+## 11. Knowledge check: questions and answers
 
 1. **What is a pull request?** A proposal to integrate changes, with review and validation before merge.
 2. **Does opening a PR merge code?** No; it starts a review and integration workflow.
@@ -283,13 +282,13 @@ Only run the `git add` and `git commit` conflict-resolution steps if a merge con
 19. **What is the difference between PR and deployment?** A PR proposes code integration; deployment applies code to an environment.
 20. **What happens after merging?** Update your local base branch, clean up feature branches, and follow deployment procedures if applicable.
 
-## 12. Scenario-based interview answer
+## 12. Real-world scenario: delivering a SQL performance fix
 
-**Question:** Your team maintains data warehouse stored procedures. How would you deliver a performance fix safely?
+**Scenario:** Your team maintains data warehouse stored procedures. How would you deliver a performance fix safely?
 
-**Sample answer:**
+**Recommended approach:**
 
-> I would branch from the latest `main`, make the change in a focused commit, and validate SQL correctness and performance in a non-production environment. I would push the branch and create a pull request documenting the issue, the changes, the test results, and rollback considerations. I would respond to review feedback and ensure required CI checks pass. Once approved, I would merge according to the team's branch rules. Deployment to SQL Server would then follow our controlled release process, with post-deployment validation and monitoring.
+> Branch from the latest `main`, make the change in a focused commit, and validate SQL correctness and performance in a non-production environment. Push the branch and create a pull request documenting the issue, the changes, the test results, and rollback considerations. Respond to review feedback and ensure required CI checks pass. Once approved, merge according to the team's branch rules. Deployment to SQL Server then follows a controlled release process, with post-deployment validation and monitoring.
 
 ## 13. Hands-on assignment
 
@@ -319,10 +318,3 @@ git switch main
 git pull --ff-only origin main
 ```
 
-## Next tutorial
-
-**Tutorial 03: Git Merge Conflicts, Practical Exercises and Troubleshooting**
-
----
-
-*Educational examples only. Never upload company-confidential scripts, credentials, production data or connection strings to a personal or public GitHub repository.*
