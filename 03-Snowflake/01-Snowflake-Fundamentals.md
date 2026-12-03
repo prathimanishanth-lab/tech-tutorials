@@ -280,6 +280,4 @@ A financial analytics team needs to report on loan transactions stored in SQL Se
 - [Snowflake documentation](https://docs.snowflake.com/)
 - [Snowflake SQL reference](https://docs.snowflake.com/en/sql-reference)
 
----
 
-*Technical learning material with synthetic examples. Do not upload confidential employer code, credentials, connection strings or production data to public repositories.*
