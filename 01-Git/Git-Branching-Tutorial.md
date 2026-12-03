@@ -2,11 +2,11 @@
 
 **Level:** Beginner to Advanced  
 **Audience:** SQL Server, SSIS, ETL, Data Warehouse and BI professionals  
-**Series:** Technical Interview Preparation | Tutorial 01
+**Series:** Technical Learning Notes | Tutorial 01
 
 ## Learning objectives
 
-By the end of this tutorial, you will be able to create, switch, merge, rebase and delete Git branches; explain merge conflicts; publish feature branches; and answer Git interview questions.
+By the end of this tutorial, you will be able to create, switch, merge, rebase and delete Git branches; explain merge conflicts; publish feature branches; and apply branching practices in collaborative development.
 
 ## 1. What is Git branching?
 
@@ -60,24 +60,24 @@ Names are conventions, not special Git keywords.
 | Force-delete local branch | `git branch -D feature/etl` |
 | Delete remote branch | `git push origin --delete feature/etl` |
 
-**Interview distinction:** `git branch feature/etl` creates a branch but does **not** switch to it; `git switch -c feature/etl` does both.
+**Key distinction:** `git branch feature/etl` creates a branch but does **not** switch to it; `git switch -c feature/etl` does both.
 
 ## 4. Hands-on exercise: SQL Server ETL feature branch
 
 ### Prerequisites
 - Git installed and configured with your name and email.
-- A local clone of your own GitHub repository, for example `Technical-Interview-Preparation`.
+- A local clone of your own GitHub repository, for example `tech-tutorials`.
 - A remote named `origin` configured if you want to push to GitHub.
 
 ### Step 1: Enter your repository and update `main`
 
 ```bash
-cd Technical-Interview-Preparation
+cd tech-tutorials
 git switch main
 git pull --ff-only origin main
 ```
 
-If you do not yet have a local clone, use the **Code** button in GitHub to copy your repository's clone URL, then run `git clone <your-repository-url>` and `cd Technical-Interview-Preparation`.
+If you do not yet have a local clone, use the **Code** button in GitHub to copy your repository's clone URL, then run `git clone <your-repository-url>` and `cd tech-tutorials`.
 
 ### Step 2: Create a feature branch
 
@@ -196,11 +196,11 @@ git push origin --delete feature/customer-incremental-load
 
 `-d` checks whether the branch is merged; `-D` bypasses that safety check and should be used carefully.
 
-## 9. Scenario: two developers editing the same SSIS package
+## 9. Real-world scenario: two developers editing the same SSIS package
 
-**Interview question:** You and another developer both modify the same `.dtsx` package. How do you manage the changes?
+**Scenario:** You and another developer both modify the same `.dtsx` package. How do you manage the changes?
 
-**Suggested answer:**
+**Recommended workflow:**
 1. Create separate feature branches from the latest `main`.
 2. Make small, focused commits and push regularly.
 3. Open a pull request with test evidence.
@@ -208,7 +208,7 @@ git push origin --delete feature/customer-incremental-load
 5. Reopen and validate the SSIS package in SSDT, including connections and package execution tests.
 6. Merge only after review and pipeline checks pass.
 
-## 10. Interview questions and concise answers
+## 10. Knowledge check: questions and concise answers
 
 1. **What is a Git branch?** A movable reference to a commit, enabling independent development.
 2. **Why use feature branches?** To isolate changes and enable review before integration.
@@ -236,7 +236,7 @@ git push origin --delete feature/customer-incremental-load
 6. Create a pull request targeting `main`.
 7. Explain what would happen if another developer edited the same SQL lines.
 
-## 12. Quick revision cheat sheet
+## 12. Quick reference cheat sheet
 
 ```bash
 git branch
@@ -258,4 +258,4 @@ git branch -d feature/sql-performance
 
 ---
 
-*Part of the Technical Interview Preparation tutorial series. Examples are for learning; do not upload confidential employer code, connection strings, credentials, or production data to a public repository.*
+*Part of the Technical Learning Notes series. Examples are for learning; do not upload confidential employer code, connection strings, credentials, or production data to a public repository.*
