@@ -1,6 +1,6 @@
 # CI/CD Fundamentals
 
-**Technical Interview Preparation | Tutorial 04**  
+**Technical Learning Notes | Tutorial 04**  
 **Level:** Beginner to Advanced  
 **Focus:** Git, GitHub Actions, GitLab CI/CD, SQL Server, SSIS, ETL and Data Warehousing
 
@@ -20,7 +20,7 @@ Feature branch -> Pull request -> Build and tests -> Review
 
 Git merging source code does not itself change a production database.
 
-**Interview answer:** CI/CD automates integration, validation, testing and release activities to improve consistency, traceability and delivery speed.
+**Key takeaway:** CI/CD automates integration, validation, testing and release activities to improve consistency, traceability and delivery speed.
 
 ## 2. Continuous Integration (CI)
 
@@ -30,7 +30,7 @@ Developers frequently integrate changes into a shared repository. A push or pull
 Push -> Pipeline trigger -> Validate -> Build -> Test -> Pass / Fail
 ```
 
-**Interview answer:** CI means integrating changes frequently and validating them through automated builds and tests.
+**Key takeaway:** CI means integrating changes frequently and validating them through automated builds and tests.
 
 ## 3. Continuous Delivery vs Continuous Deployment
 
@@ -98,7 +98,7 @@ GitLab CI/CD has different YAML syntax.
 
 ## 7. Hands-on: First GitHub Actions pipeline
 
-1. Open your `Technical-Interview-Preparation` repository.
+1. Open your `tech-tutorials` repository.
 2. Choose **Add file > Create new file**.
 3. Name the file `.github/workflows/first-pipeline.yml`.
 4. Paste the following:
@@ -169,7 +169,7 @@ jobs:
 
 **Prerequisites:** A compatible SQL database project and the required build tooling/components must be installed on the runner. Traditional SSDT projects may need additional Visual Studio components; SDK-style SQL projects may use a different build command. A successful build does not prove stored procedures work against a live database.
 
-**Interview answer:** Store schema objects in Git, build and test the database project, produce a DACPAC, and deploy the approved artifact through controlled environments.
+**Implementation pattern:** Store schema objects in Git, build and test the database project, produce a DACPAC, and deploy the approved artifact through controlled environments.
 
 ## 9. What is a DACPAC?
 
@@ -252,15 +252,15 @@ These are placeholder commands, not actual SQL validation, tests or deployment. 
 - Record deployment logs and post-release checks.
 - Plan recovery; do not assume every failed database deployment rolls back automatically.
 
-## 13. Real-world interview scenario
+## 13. Real-world implementation scenario
 
-**Question:** How would you implement CI/CD for a SQL Server data warehouse with SSIS packages?
+**Scenario:** How would you implement CI/CD for a SQL Server data warehouse with SSIS packages?
 
-**Suggested answer:**
+**Recommended approach:**
 
-> I would maintain the SQL database project and SSIS source in Git. Developers would create feature branches and pull requests. CI would validate and build the projects, run available automated tests and generate DACPAC and ISPAC artifacts. Approved artifacts would be deployed to DEV, tested and promoted to UAT. Production deployment would require authorization and follow change-management controls. I would secure credentials, capture deployment logs, validate ETL execution and prepare recovery procedures.
+> Maintain the SQL database project and SSIS source in Git. Developers create feature branches and pull requests. CI validates and builds the projects, runs available automated tests and generates DACPAC and ISPAC artifacts. Approved artifacts are deployed to DEV, tested and promoted to UAT. Production deployment requires authorization and follows change-management controls. Secure credentials, capture deployment logs, validate ETL execution and prepare recovery procedures.
 
-## 14. Interview questions and answers
+## 14. Knowledge check: questions and answers
 
 | # | Question | Short answer |
 |---|---|---|
@@ -318,7 +318,7 @@ SQL Project -> Build -> DACPAC -> Deploy -> SQL Server
 3. Explain the SSIS deployment path: Source -> Build -> ISPAC -> SSISDB -> Configure -> Execute -> Verify.
 4. Describe where you would store secrets and why production should require approval.
 
-## 17. Quick revision
+## 17. Quick reference
 
 - **Git:** Tracks source code.
 - **CI:** Integrates and validates changes.
@@ -327,14 +327,8 @@ SQL Project -> Build -> DACPAC -> Deploy -> SQL Server
 - **DACPAC:** SQL Server schema deployment artifact.
 - **ISPAC:** SSIS project deployment artifact.
 
-**One-minute interview answer:**
+**Summary:**
 
-> CI/CD automates integration, testing and releases. CI builds and validates code changes. Continuous Delivery prepares tested artifacts for release, while Continuous Deployment automatically releases qualifying changes. For SQL Server and SSIS, I would store code in Git, build projects, generate DACPAC and ISPAC artifacts, promote them through DEV and UAT, and use approvals, secure credentials, logs and verification for production releases.
+> CI/CD automates integration, testing and releases. CI builds and validates code changes. Continuous Delivery prepares tested artifacts for release, while Continuous Deployment automatically releases qualifying changes. For SQL Server and SSIS, source code can be maintained in Git, projects built into DACPAC and ISPAC artifacts, and releases promoted through DEV and UAT with approvals, secure credentials, logs and production verification.
 
-## Next tutorial
-
-**Tutorial 05: GitHub Actions and GitLab CI/CD: Complete Hands-On Project**
-
----
-
-*Educational material only. Do not upload confidential employer code, credentials, production data or connection strings to a public repository.*
+roduction data or connection strings to a public repository.*
