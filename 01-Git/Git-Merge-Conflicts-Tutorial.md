@@ -1,4 +1,4 @@
-# Git Merge Conflicts: Practical Tutorial and Interview Preparation
+# Git Merge Conflicts: Practical Tutorial and Troubleshooting Guide
 
 **Tutorial 03 | Beginner to Advanced**  
 **For:** SQL Server, SSIS, ETL, Data Warehousing and BI professionals
@@ -8,7 +8,7 @@
 - How to resolve conflicts in a SQL script safely.
 - How conflicts differ during merge, rebase and cherry-pick.
 - How to abort an operation, use VS Code, and prevent avoidable conflicts.
-- How to answer scenario-based interview questions.
+- How to handle real-world conflict resolution scenarios.
 
 ## 1. What is a merge conflict?
 
@@ -254,7 +254,7 @@ Button labels and merge-editor layout can vary by VS Code version. Always inspec
 
 Conflicts cannot always be prevented, and a conflict-free merge does not guarantee correct behavior.
 
-## 11. Interview questions and answers
+## 11. Knowledge check: questions and answers
 
 1. **What is a merge conflict?** Git cannot automatically reconcile competing changes during integration.
 2. **When does it occur?** Commonly when the same lines are changed differently or a file is modified on one side and deleted on another.
@@ -275,15 +275,15 @@ Conflicts cannot always be prevented, and a conflict-free merge does not guarant
 17. **Why is rebasing shared branches risky?** It rewrites commit history and can disrupt collaborators.
 18. **How do you resolve SSIS merge conflicts?** Review XML changes carefully and validate the merged package in SSDT.
 19. **How do you reduce conflicts?** Small PRs, frequent synchronization, and coordination.
-20. **What would you tell an interviewer about production safety?** Merge source code in Git, then test and deploy via controlled processes; Git merging itself does not update a database.
+20. **What should you consider for production safety?** Merge source code in Git, then test and deploy via controlled processes; Git merging itself does not update a database.
 
-## 12. Scenario-based interview answer
+## 12. Real-world scenario: resolving conflicting ETL changes
 
-**Question:** Two developers modified the same ETL stored procedure. Your pull request has conflicts. What do you do?
+**Scenario:** Two developers modified the same ETL stored procedure. Your pull request has conflicts. What do you do?
 
-**Answer:**
+**Resolution approach:**
 
-> I first check the target branch and inspect the conflicted files. I update my feature branch with the latest mainline changes and resolve each conflicting SQL section based on the intended business logic, rather than simply accepting one side. I run syntax, functional and performance checks in a non-production environment. After staging and completing the merge, I push the updated branch, document the resolution in the PR and request re-review if needed. I only merge once required checks and approvals are satisfied.
+> First, check the target branch and inspect the conflicted files. Update the feature branch with the latest mainline changes and resolve each conflicting SQL section based on the intended business logic, rather than simply accepting one side. Run syntax, functional and performance checks in a non-production environment. After staging and completing the merge, push the updated branch, document the resolution in the PR and request re-review if needed. Merge only once required checks and approvals are satisfied.
 
 ## 13. Practice checklist
 
