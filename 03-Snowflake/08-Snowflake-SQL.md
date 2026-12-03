@@ -407,8 +407,4 @@ SQL Server -> ADF -> ADLS -> Snowflake RAW.LOAN_UPDATES
 - [Snowflake documentation](https://docs.snowflake.com/)
 - [Snowflake SQL reference](https://docs.snowflake.com/en/sql-reference)
 
-[Back to tutorial index](README.md)
 
----
-
-*Technical learning notes with synthetic examples. Run only in a sandbox and never publish confidential data or credentials.*
