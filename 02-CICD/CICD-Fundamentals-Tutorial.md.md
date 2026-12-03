@@ -330,5 +330,4 @@ SQL Project -> Build -> DACPAC -> Deploy -> SQL Server
 **Summary:**
 
 > CI/CD automates integration, testing and releases. CI builds and validates code changes. Continuous Delivery prepares tested artifacts for release, while Continuous Deployment automatically releases qualifying changes. For SQL Server and SSIS, source code can be maintained in Git, projects built into DACPAC and ISPAC artifacts, and releases promoted through DEV and UAT with approvals, secure credentials, logs and production verification.
-
-roduction data or connection strings to a public repository.*
+ 
