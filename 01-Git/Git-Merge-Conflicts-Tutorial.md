@@ -311,11 +311,3 @@ git merge --abort          # cancel merge in progress
 git rebase --abort         # cancel rebase in progress
 git log --oneline --graph --all
 ```
-
-## Next tutorial
-
-**Tutorial 04: CI/CD Fundamentals for SQL Server, SSIS and Data Warehousing**
-
----
-
-*This tutorial uses synthetic example SQL. Never publish company-confidential code, passwords, connection strings or production data in a personal GitHub repository.*
