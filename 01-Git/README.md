@@ -1,6 +1,6 @@
-# Git Tutorials and Interview Preparation
+# Git Tutorials and Practical Learning
 
-Welcome to the **Git** learning section of my [tech-tutorials repository](https://github.com/prathimanishanth-lab/tech-tutorials). This folder contains hands-on tutorials and interview preparation notes covering Git branching, pull requests, code reviews, merge conflicts, and CI/CD workflows.
+Welcome to the **Git** learning section of my [tech-tutorials repository](https://github.com/prathimanishanth-lab/tech-tutorials). This folder contains hands-on tutorials and technical learning notes covering Git branching, pull requests, code reviews, merge conflicts, and CI/CD workflows.
 
 ## Tutorials
 
@@ -11,7 +11,9 @@ The links below match the four Markdown tutorial files in this folder.
 | 1 | [Git Branching Tutorial](Git-Branching-Tutorial.md) | Branch creation, switching, merging, and branch-based development. |
 | 2 | [Git Merge Conflicts Tutorial](Git-Merge-Conflicts-Tutorial.md) | Understanding, resolving, and preventing merge conflicts. |
 | 3 | [Git Pull Requests and Code Reviews Tutorial](Git-Pull-Requests-and-Code-Reviews-Tutorial.md) | Pull requests, reviewing changes, and collaborative development. |
-| 4 | [Git Branching, Pull Requests and CI/CD](Git-Branching-Pull-Requests-CICD.md) | How branching and pull requests fit into CI/CD workflows. |
+| 4 | [Git Development Workflow and CI/CD](Git-Development-Workflow-CICD.md) | How branching and pull requests fit into CI/CD workflows. |
+
+> If the fourth file has not yet been renamed, change the link above back to `Git-Branching-Pull-Requests-CICD.md` until the rename is complete.
 
 ## What is Git?
 
@@ -60,7 +62,7 @@ git push -u origin feature/update-git-notes
 
 On GitHub, open a pull request from the feature branch, review the changes, and merge after checks and approvals as appropriate.
 
-## Interview questions
+## Knowledge Check: Questions and Answers
 
 **1. What is the difference between Git and GitHub?**  
 Git is the version control system; GitHub hosts repositories and provides collaboration features.
@@ -85,7 +87,7 @@ A push or pull request can trigger automated workflows that build, test, or vali
 ```text
 tech-tutorials/
 └── Git/
-    ├── Git-Branching-Pull-Requests-CICD.md
+    ├── Git-Development-Workflow-CICD.md
     ├── Git-Branching-Tutorial.md
     ├── Git-Merge-Conflicts-Tutorial.md
     ├── Git-Pull-Requests-and-Code-Reviews-Tutorial.md
@@ -94,4 +96,4 @@ tech-tutorials/
 
 ---
 
-**Learning goal:** Build practical Git and GitHub skills for data engineering, software development, DevOps, and technical interviews.
+**Learning goal:** Build practical Git and GitHub skills for data engineering, software development, DevOps, and collaborative technical projects.
