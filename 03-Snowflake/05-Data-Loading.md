@@ -370,4 +370,3 @@ For a reliable SQL Server to Snowflake pipeline:
 - [Snowflake documentation](https://docs.snowflake.com/)
 - [Snowflake SQL reference](https://docs.snowflake.com/en/sql-reference)
 
-*Technical learning notes with synthetic examples. Use a sandbox and never publish confidential data, passwords or connection strings.*
