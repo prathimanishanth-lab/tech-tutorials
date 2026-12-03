@@ -1,10 +1,10 @@
-# Snowflake Cloud-Native Data Platform: Interview Tutorial
+# Snowflake Cloud-Native Data Platform: Practical Tutorial
 
 ## 1. What does cloud-native mean?
 
 A **cloud-native data platform** is designed from the outset to operate on cloud infrastructure and take advantage of managed services, elastic scaling, and cloud integrations. It is **built for the cloud**, rather than simply moved to a cloud-hosted server.
 
-**Interview one-liner:** Cloud-native means *built for the cloud, not just hosted in the cloud*.
+**Key takeaway:** Cloud-native means *built for the cloud, not just hosted in the cloud*.
 
 ## 2. Why is Snowflake cloud-native?
 
@@ -62,7 +62,7 @@ Separate warehouses can isolate ETL and reporting workloads while accessing the 
 
 ## 6. Practical Azure data engineering scenario
 
-**Interview question:** How would you integrate SQL Server, Azure Data Factory, Azure Data Lake, Snowflake, and Power BI?
+**Scenario:** How would you integrate SQL Server, Azure Data Factory, Azure Data Lake, Snowflake, and Power BI?
 
 ```text
 SQL Server
@@ -111,7 +111,7 @@ GROUP BY CUSTOMER_ID;
 
 These examples are illustrative. Production pipelines also require schema validation, error handling, access controls, monitoring, and incremental-load design.
 
-## 7. Interview questions and model answers
+## 7. Knowledge check: questions and answers
 
 ### Q1. What is a cloud-native data platform?
 
@@ -137,7 +137,7 @@ Azure Data Factory can orchestrate pipelines, ADLS Gen2 can stage source files, 
 
 `COPY INTO` is an explicitly executed bulk-load command, commonly used in batch workflows. Snowpipe provides managed continuous file ingestion, often triggered by cloud storage event notifications.
 
-## 8. Strong 30-second interview answer
+## 8. Concept summary
 
 > A cloud-native data platform is designed specifically to run on cloud infrastructure rather than being a traditional database simply hosted on a cloud VM. Snowflake is cloud-native because it operates as a managed platform on AWS, Azure, and Google Cloud. It separates storage and compute, supports elastic virtual warehouses, and integrates with cloud storage, pipeline orchestration, security, and BI services. This lets data engineers focus on ingestion, transformation, and analytics instead of managing database servers.
 
@@ -152,4 +152,4 @@ Azure Data Factory can orchestrate pipelines, ADLS Gen2 can stage source files, 
 | SQL Server compute resources | Snowflake virtual warehouses |
 | Power BI on SQL Server | Power BI on Snowflake |
 
-**Remember:** The best interview answer connects the definition to a practical end-to-end architecture and explains *why* independent scaling and managed infrastructure matter.
+
