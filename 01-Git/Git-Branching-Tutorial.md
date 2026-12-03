@@ -251,11 +251,3 @@ git log --oneline --graph --all
 git merge feature/sql-performance
 git branch -d feature/sql-performance
 ```
-
-## 13. Next tutorial
-
-**Git Pull Requests:** code review, approvals, branch protection, and CI checks.
-
----
-
-*Part of the Technical Learning Notes series. Examples are for learning; do not upload confidential employer code, connection strings, credentials, or production data to a public repository.*
